@@ -1,0 +1,222 @@
+export const RESUME_DOWNLOAD_URL = '/Nishant_Ranjan_Resume.pdf';
+
+export const PORTFOLIO_DATA = {
+  profile: {
+    name: 'Nishant Ranjan',
+    brand: 'NISHANT R.',
+    status: ' ONLINE - IMMEDIATE JOINER',
+    title: 'DATA SCIENTIST',
+    statement:
+      'Aspiring Data Scientist skilled in Python, SQL, Machine Learning, and Data Analysis. Interested in exploring data, building machine learning models, and solving real-world problems. Currently pursuing an M.Tech in Machine Learning and Data Science.',
+    metrics: [
+      { value: '5', label: 'Machine Learning Projects' },
+      { value: '500+', label: 'DSA Problems Solved' },
+      { value: '7.5', label: 'M.Tech CGPA · TMU MORADABAD' },
+    ],
+    about: {
+      headline: 'I like building simple systems that use data to solve real-world problems.',
+      paragraphs: [
+        'I work with data analytics, machine learning, dashboards, and full-stack development to build useful solutions.',
+        'Currently pursuing an M.Tech in Machine Learning & Data Science, with a focus on data analysis, machine learning, dashboards, and full-stack development.',
+      ],
+      coreTech: [
+        'Python',
+        'Java',
+        'Data Analysis',
+        'Mathematics',
+        'Machine Learning',
+        'Deep Learning',
+        'React',
+        'Node.js',
+        'Express.js',
+        'MongoDB',
+        'Git & GitHub',
+        'AWS',
+      ],
+      careAbout: [
+        'Data-driven decision making & EDA',
+        'Interactive dashboards & KPI reporting',
+        'Machine learning & statistical analysis',
+        'Scalable web architectures & REST APIs',
+        'Clean code & attention to detail',
+      ],
+    },
+    contact: {
+      email: 'nishantranjan1801@gmail.com',
+      location: 'Noida, India',
+      github: 'https://github.com/nishant1800',
+      githubHandle: 'GitHub',
+      linkedin: 'https://www.linkedin.com/in/nishant1800/',
+      linkedinHandle: 'LinkedIn',
+      leetcode: 'https://leetcode.com/nishant1800',
+      leetcodeHandle: 'LeetCode',
+      phone: '+91-7858040870',
+      phoneHref: 'tel:+917858040870',
+    },
+  },
+  skillCategories: [
+    {
+      id: 'languages',
+      label: 'Languages',
+      items: ['Python', 'Java', 'JavaScript'],
+    },
+    {
+      id: 'datascience',
+      label: 'Data Science & ML',
+      items: [
+        'Machine Learning',
+        'Deep Learning',
+        'Mathematics',
+        'Feature Engineering',
+      ],
+    },
+    {
+      id: 'analysis',
+      label: 'Data Analysis & BI',
+      items: [
+        'Pandas',
+        'NumPy',
+        'EDA',
+        'Statistics',
+        'Data Cleaning',
+        'Power BI',
+        'DAX',
+        'Excel',
+        'Matplotlib',
+        'Seaborn',
+      ],
+    },
+    {
+      id: 'frontend',
+      label: 'Frontend',
+      items: ['React.js', 'HTML5', 'CSS3', 'Bootstrap CSS', 'Material UI'],
+    },
+    {
+      id: 'backend',
+      label: 'Backend',
+      items: ['Node.js', 'Express.js', 'REST APIs', 'JWT Authentication'],
+    },
+    {
+      id: 'databases',
+      label: 'Databases',
+      items: ['MySQL', 'SQLite', 'MongoDB'],
+    },
+    {
+      id: 'tools',
+      label: 'Developer Tools',
+      items: ['Git', 'GitHub', 'Docker', 'AWS', 'Linux', 'Jupyter', 'Antigravity'],
+    },
+  ],
+  skillUsage: {
+    Python: ['customer-churn-analysis', 'customer-shopping-behaviour'],
+    SQL: ['customer-churn-analysis', 'customer-shopping-behaviour', 'radical-minds'],
+    Pandas: ['customer-churn-analysis', 'customer-shopping-behaviour'],
+    'Data Cleaning': ['customer-churn-analysis', 'customer-shopping-behaviour'],
+    EDA: ['customer-churn-analysis', 'customer-shopping-behaviour'],
+    SQLite: ['customer-churn-analysis'],
+    Matplotlib: ['customer-churn-analysis'],
+    Seaborn: ['customer-churn-analysis'],
+    MySQL: ['customer-shopping-behaviour'],
+    'Power BI': ['customer-shopping-behaviour'],
+    Excel: ['radical-minds'],
+    'React.js': ['bluestock'],
+    'Node.js': ['bluestock'],
+    'Express.js': ['bluestock'],
+    MongoDB: ['bluestock'],
+    'JWT Authentication': ['bluestock'],
+  },
+  specialLookup: {
+    'radical-minds': { name: 'Associate Analyst — Radical Minds (Experience)' },
+    bluestock: { name: 'SDE Intern — Bluestock (Experience)' },
+  },
+  projects: [
+    {
+      id: 'customer-churn-analysis',
+      name: 'Customer Churn Analysis',
+      tag: 'Mission 01',
+      status: 'Completed',
+      desc: 'Analyzed customer data to identify churn patterns, retention trends, and key churn drivers.',
+      objective:
+        'Analyze customer subscription, behavior, and support interaction data to uncover churn patterns and customer retention trends.',
+      features: [
+        'Cleaned and preprocessed raw customer datasets using Python and Pandas',
+        'Used SQL and SQLite to analyze subscription plans, customer behavior, and support interactions',
+        'Created visualizations using Matplotlib and Seaborn to understand factors associated with customer churn',
+      ],
+      build:
+        'End-to-end exploratory data analysis pipeline combining Python data cleaning, SQLite querying, and statistical visualizations.',
+      stack: ['Python', 'Pandas', 'SQL', 'SQLite', 'Matplotlib', 'Seaborn'],
+      accent: '#34e17a',
+      links: {
+        github: 'https://github.com/nishant1800/Churn_Analysis.git',
+        live: null,
+      },
+    },
+    {
+      id: 'customer-shopping-behaviour',
+      name: 'Customer Shopping Behaviour Analysis',
+      tag: 'Mission 02',
+      status: 'Completed',
+      desc: 'Analyzed customer shopping data to identify buying patterns, segments, and product performance with Power BI.',
+      objective:
+        'Analyze customer shopping data to identify buying patterns, customer segments, sales trends, and product performance.',
+      features: [
+        'Cleaned and processed shopping transaction data using Python (Pandas) and stored it in MySQL',
+        'Used SQL queries to analyze sales, customer segments, and product performance',
+        'Created an interactive Power BI dashboard to visualize key business insights',
+      ],
+      build:
+        'Integrated Python ETL, MySQL relational storage, SQL analytics, and an interactive Power BI business intelligence dashboard.',
+      stack: ['Python', 'Pandas', 'MySQL', 'SQL', 'Power BI'],
+      accent: '#22e6b0',
+      links: {
+        github: 'https://github.com/nishant1800/Customer-Behavior-Analysis.git',
+        live: null,
+      },
+    },
+  ],
+  experience: [
+    {
+      level: 'LEVEL 02',
+      current: true,
+      role: 'Associate Analyst',
+      company: 'Radical Minds (Bengaluru)',
+      date: 'November 2025 – June 2026',
+      points: [
+        'Analyzed customer data to identify common issues and trends.',
+        'Prepared daily and weekly reports to track performance and resolution time.',
+        'Collaborated with team members to improve operational processes.',
+      ],
+      stack: ['Data Analysis', 'Reporting', 'Operations', 'Excel', 'SQL'],
+    },
+    {
+      level: 'LEVEL 01',
+      current: false,
+      role: 'SDE Intern',
+      company: 'Bluestock (Remote)',
+      date: 'June 2025 – August 2025',
+      points: [
+        'Developed a full-stack IPO web application using React.js, Node.js, Express.js and MongoDB that lets users browse, check and apply for IPOs online.',
+        'Implemented secure JWT-based authentication and session persistence, protecting user routes and data.',
+        'Modeled and stored user and IPO data in MongoDB, using schemas and indexing for efficient queries.',
+      ],
+      stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT'],
+    },
+  ],
+  education: [
+    {
+      category: 'Education',
+      degree: 'Masters of Technology',
+      field: 'Machine Learning & Data Science',
+      institution: 'Teerthanker Mahaveer University, Moradabad',
+      meta: '2026 – Present | India',
+    },
+    {
+      category: 'Education',
+      degree: 'Bachelors of Technology',
+      field: 'Civil Engineering',
+      institution: 'Bihar Engineering University, Patna',
+      meta: '2020 – 2024 | India',
+    },
+  ],
+};

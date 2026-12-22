@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 2529 >> stream
+BT /F2 18 Tf 50 760 Td (NISHANT RANJAN) Tj ET
+BT /F1 10 Tf 50 742 Td (Data Analyst  |  +91-7858040870  |  nishantranjan1801@gmail.com  |  Bengaluru, India) Tj ET
+BT /F2 12 Tf 50 714 Td (SUMMARY) Tj ET
+BT /F1 10 Tf 50 698 Td (Entry-level Data Analyst skilled in Python, SQL, Excel, and Power BI. Experienced in data cleaning,) Tj ET
+BT /F1 10 Tf 50 684 Td (exploratory data analysis, and dashboard development. Pursuing M.Tech in ML & Data Science.) Tj ET
+BT /F2 12 Tf 50 656 Td (SKILLS) Tj ET
+BT /F1 10 Tf 50 640 Td (Languages: Python, SQL, Java   |   Databases: MySQL, SQLite, MongoDB) Tj ET
+BT /F1 10 Tf 50 626 Td (Analysis: Pandas, NumPy, EDA, Statistics, Data Cleaning) Tj ET
+BT /F1 10 Tf 50 612 Td (Visualization: Power BI, DAX, Excel, Matplotlib, Seaborn   |   Tools: Git, GitHub, Docker, AWS, Linux, Jupyter) Tj ET
+BT /F2 12 Tf 50 584 Td (EXPERIENCE) Tj ET
+BT /F2 10 Tf 50 568 Td (Associate Analyst - Radical Minds \(Bengaluru\)  [Nov 2025 - Jun 2026]) Tj ET
+BT /F1 10 Tf 50 554 Td (- Analyzed customer data to identify common issues and trends.) Tj ET
+BT /F1 10 Tf 50 540 Td (- Prepared daily and weekly reports to track performance and resolution time.) Tj ET
+BT /F1 10 Tf 50 526 Td (- Collaborated with team members to improve operational processes.) Tj ET
+BT /F2 10 Tf 50 504 Td (SDE Intern - Bluestock \(Remote\)  [Jun 2025 - Aug 2025]) Tj ET
+BT /F1 10 Tf 50 490 Td (- Developed a full-stack IPO web application using React.js, Node.js, Express.js, and MongoDB.) Tj ET
+BT /F1 10 Tf 50 476 Td (- Implemented secure JWT-based authentication, session persistence, and indexed MongoDB schemas.) Tj ET
+BT /F2 12 Tf 50 448 Td (PROJECTS) Tj ET
+BT /F2 10 Tf 50 432 Td (Customer Churn Analysis \(Python, Pandas, SQL, SQLite, Matplotlib, Seaborn\)) Tj ET
+BT /F1 10 Tf 50 418 Td (- Cleaned customer data, queried subscription & support records in SQLite, and visualized churn drivers.) Tj ET
+BT /F2 10 Tf 50 396 Td (Customer Shopping Behaviour Analysis \(Python, Pandas, MySQL, SQL, Power BI\)) Tj ET
+BT /F1 10 Tf 50 382 Td (- Stored cleaned data in MySQL, analyzed segments via SQL, and built an interactive Power BI dashboard.) Tj ET
+BT /F2 12 Tf 50 354 Td (EDUCATION & CERTIFICATES) Tj ET
+BT /F1 10 Tf 50 338 Td (M.Tech in Machine Learning & Data Science - Teerthanker Mahaveer University \(2026 - Present\)) Tj ET
+BT /F1 10 Tf 50 324 Td (B.Tech in Civil Engineering - Bihar Engineering University, Patna \(2020 - 2024, CGPA: 7.02/10\)) Tj ET
+BT /F1 10 Tf 50 310 Td (Certificate: GeeksforGeeks 160 Days Problem Solving) Tj ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002832 00000 n 
+0000002902 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+2977
+%%EOF
