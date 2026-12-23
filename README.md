@@ -3,7 +3,7 @@
 Welcome to my personal portfolio repository! This website showcases my skills, projects, education, and experience in **Data Science, Machine Learning, and Data Analytics**.
 
 ## 🌐 Live Portfolio
-[View My Portfolio](YOUR_PORTFOLIO_LINK)
+https://nishantranjan.onrender.com/
 
 ## 👨‍💻 About Me
 I am an aspiring Data Scientist passionate about working with data, building machine learning models, and developing data-driven solutions.
